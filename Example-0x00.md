@@ -63,6 +63,7 @@ FF FF FF FF | obj_f_destroyed_aid
 00 00 00 00 | obj_f_category
 00 | obj_f_pad_ias_1
 00 | obj_f_pad_i64as_1
+
 00 00 00 00 | obj_f_wall_flags
 00 00 00 00 | obj_f_wall_pad_i_1
 00 00 00 00 | obj_f_wall_pad_i_2
