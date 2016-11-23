@@ -1,6 +1,7 @@
 002028 - Portal.pro
 
-```77 00 00 00 | OBJ_HEADER
+```hex
+77 00 00 00 | OBJ_HEADER
 FF FF 00 00 | OBJ_TYPE -> PROTO
 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 | NULL
 01 00 00 00 AA F3 5D 01 EC 07 00 00 02 00 00 00 A2 F3 5D 01 1F F7 D9 F6 | GUID -> PROTO_NUM
@@ -70,4 +71,3 @@ FF FF FF FF | obj_f_destroyed_aid
 00 00 00 00 | obj_f_portal_pad_i_2
 00 | obj_f_portal_pad_ias_1
 00 | obj_f_portal_pad_i64as_1
-```
