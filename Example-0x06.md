@@ -67,13 +67,13 @@ FF FF FF FF | obj_f_destroyed_aid
 00 | obj_f_pad_i64as_1
 
 00 00 00 00 | obj_f_item_flags
-00 01 00 00 | obj_f_item_parent
-00 00 00 00 | obj_f_item_weight
-00 01 00 00 | obj_f_item_magic_weight_adj
-00 00 00 00 | obj_f_item_worth
-00 01 10 00 | obj_f_item_mana_store
-60 00 00 00 | obj_f_item_inv_aid
-00 | obj_f_item_inv_location
+00 | obj_f_item_parent
+01 00 00 00 | obj_f_item_weight
+00 00 00 00 | obj_f_item_magic_weight_adj
+01 00 00 00 | obj_f_item_worth
+00 00 00 00 | obj_f_item_mana_store
+01 10 00 60 | obj_f_item_inv_aid
+00 00 00 00 | obj_f_item_inv_location
 FF FF FF FF | obj_f_item_use_aid_fragment
 00 00 00 00 | obj_f_item_magic_tech_complexity
 00 00 00 00 | obj_f_item_discipline
