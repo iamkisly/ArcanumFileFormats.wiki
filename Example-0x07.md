@@ -77,8 +77,7 @@ FF FF FF FF | obj_f_destroyed_aid
 00 00 00 00 | obj_f_item_magic_tech_complexity
 00 00 00 00 | obj_f_item_discipline
 6B 1F 00 00 | obj_f_item_description_unknown
-6B 1F 00 00 | obj_f_item_description_unknown
-7E 1B 00 00 | obj_f_item_description_effects
+6B 1F 00 00 | obj_f_item_description_effects
 10 27 00 00 | obj_f_item_spell_1
 10 27 00 00 | obj_f_item_spell_2
 10 27 00 00 | obj_f_item_spell_3
