@@ -14,7 +14,7 @@ FF FF 00 00 | OBJ_TYPE -> PROTOTYPE
 00 00 00 00 | obj_f_offset_y
 FF FF FF FF | obj_f_shadow
 
-? obj_f_overlay_fore
+01 ? obj_f_overlay_fore
 04 00 00 00 07 00 00 00 04 00 00 00 
 FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF 
 02 00 00 00 7F 00 00 00 00 00 00 00 
