@@ -66,13 +66,13 @@ A0 0F 00 00 | obj_f_sound_effect
 00 | obj_f_pad_i64as_1
 
 00 00 00 00 | obj_f_item_flags
-00 14 00 00 | obj_f_item_parent
-00 00 00 00 | obj_f_item_weight
-00 14 00 00 | obj_f_item_magic_weight_adj
-00 00 00 00 | obj_f_item_worth
-00 80 10 08 | obj_f_item_mana_store
-60 00 00 00 | obj_f_item_inv_aid
-00 | obj_f_item_inv_location
+00 | obj_f_item_parent
+14 00 00 00 | obj_f_item_weight
+00 00 00 00 | obj_f_item_magic_weight_adj
+14 00 00 00 | obj_f_item_worth
+00 00 00 00 | obj_f_item_mana_store
+80 10 08 60 | obj_f_item_inv_aid
+00 00 00 00 | obj_f_item_inv_location
 80 20 08 60 | obj_f_item_use_aid_fragment
 00 00 00 00 | obj_f_item_magic_tech_complexity
 00 00 00 00 | obj_f_item_discipline
