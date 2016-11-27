@@ -187,29 +187,29 @@ ED 03 00 00 | obj_f_critter_portrait
 00 | obj_f_critter_pad_ias_1
 00 | obj_f_critter_pad_i64as_1
 
-00 00 00 00 obj_f_pc_flags
-00 00 00 00 obj_f_pc_flags_fate
-00 obj_f_pc_reputation_idx
-00 obj_f_pc_reputation_ts_idx
-00 00 00 00 obj_f_pc_background
-00 00 00 00 obj_f_pc_background_text
-00 obj_f_pc_quest_idx
-00 obj_f_pc_blessing_idx
-00 obj_f_pc_blessing_ts_idx
-00 obj_f_pc_curse_idx
-00 obj_f_pc_curse_ts_idx
-00 00 00 00 obj_f_pc_party_id
-00 obj_f_pc_rumor_idx
-00 obj_f_pc_pad_ias_2
-00 obj_f_pc_schematics_found_idx
-00 obj_f_pc_logbook_ego_idx
-00 00 00 00 obj_f_pc_fog_mask
-01 04 00 00 00 4E 6F 6E 65 00 obj_f_pc_player_name
-00 00 00 00 obj_f_pc_bank_money
-00 obj_f_pc_global_flags
-00 obj_f_pc_global_variables
-00 00 00 00 obj_f_pc_pad_i_1
-00 00 00 00 obj_f_pc_pad_i_2
-00 obj_f_pc_pad_ias_1
-00 obj_f_pc_pad_i64as_1
+00 00 00 00 | obj_f_pc_flags
+00 00 00 00 | obj_f_pc_flags_fate
+00 | obj_f_pc_reputation_idx
+00 | obj_f_pc_reputation_ts_idx
+00 00 00 00 | obj_f_pc_background
+00 00 00 00 | obj_f_pc_background_text
+00 | obj_f_pc_quest_idx
+00 | obj_f_pc_blessing_idx
+00 | obj_f_pc_blessing_ts_idx
+00 | obj_f_pc_curse_idx
+00 | obj_f_pc_curse_ts_idx
+00 00 00 00 | obj_f_pc_party_id
+00 | obj_f_pc_rumor_idx
+00 | obj_f_pc_pad_ias_2
+00 | obj_f_pc_schematics_found_idx
+00 | obj_f_pc_logbook_ego_idx
+00 00 00 00 | obj_f_pc_fog_mask
+01 04 00 00 00 4E 6F 6E 65 00 | obj_f_pc_player_name ("None")
+00 00 00 00 | obj_f_pc_bank_money
+00 | obj_f_pc_global_flags
+00 | obj_f_pc_global_variables
+00 00 00 00 | obj_f_pc_pad_i_1
+00 00 00 00 | obj_f_pc_pad_i_2
+00 | obj_f_pc_pad_ias_1
+00 | obj_f_pc_pad_i64as_1
 ```
