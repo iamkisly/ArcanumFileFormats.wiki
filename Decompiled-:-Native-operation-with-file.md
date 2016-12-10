@@ -1,5 +1,5 @@
 ##Open File Function
-###sub_53A3D0
+###sub_53A3D0 OpenFile
 ```CPP
 //----- (0053A3D0) --------------------------------------------------------
 int __cdecl sub_53A3D0(char *a1, char *a2)
@@ -20,6 +20,7 @@ int __cdecl sub_53A3D0(char *a1, char *a2)
   return result;
 }
 
+//AllocMemoryForPtr
 //----- (0053AC00) --------------------------------------------------------
 void *sub_53AC00()
 {
@@ -171,8 +172,35 @@ LABEL_25:
 }
 ```
 
+###sub_539B70 GetSize
+```CPP
+//----- (00539B70) --------------------------------------------------------
+signed int __cdecl sub_539B70(int a1)
+{
+  int v1; // eax@1
+  signed int result; // eax@2
+  int v3; // eax@4
+
+  v1 = *(_DWORD *)(a1 + 4);
+  if ( v1 & 1 )
+  {
+    result = sub_5413D0(*(_DWORD *)(a1 + 8));
+  }
+  else if ( v1 & 2 )
+  {
+    v3 = _fileno_0(*(FILE **)(a1 + 8));
+    result = _filelength(v3);
+  }
+  else
+  {
+    result = -1;
+  }
+  return result;
+}
+```
+
 ##Read and Write Function
-###sub_53A670
+###sub_53A670 FREAD wrapper
 ```CPP
 //----- (0053A670) --------------------------------------------------------
 // обертка над size_t fread ( void * ptr, size_t size, size_t count, FILE * stream );
@@ -205,7 +233,7 @@ size_t __cdecl sub_53A670(void *a1, size_t a2, size_t a3, int a4) //FREAD
 }
 ```
 
-###sub_53A6D0
+###sub_53A6D0 FWRITE wrapper
 ```CPP
 //----- (0053A6D0) --------------------------------------------------------
 // обертка над size_t fwrite( const void * ptrvoid, size_t size, size_t count, FILE * filestream )
@@ -286,3 +314,4 @@ int __cdecl sub_541730(int a1, int a2, int a3)
   return a3 - 1; //wtf ? HexRays are you sure ?
 }
 ```
+
