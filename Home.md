@@ -6,6 +6,8 @@ Map files
     - [X] Light 
     - [X] Tile
     - [X] Obj
+    - [ ] Roof
+    - [ ] Script
     - [ ] ...
 - [X] Parse PRP
 - [X] Parse JMP
