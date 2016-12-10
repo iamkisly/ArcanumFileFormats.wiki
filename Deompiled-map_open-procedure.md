@@ -7,7 +7,8 @@
 1. load terrain
 1. load jump points
 
-Export from AdaPro6.8 & HexRays (already changed names of procedures) 
+###Export from AdaPro6.8 & HexRays 
+already changed names of procedures
 
 ```CPP
 signed int __cdecl sub_46B9A0(char *a1, char *a2, int a3) //int map_open( char* folder, char* ?, IntPrt? destination)
@@ -254,7 +255,7 @@ LABEL_43:
 }
 ```
 
-Functions time counting
+###Functions time counting
 ```CPP
 //----- (00547D00) --------------------------------------------------------
 int __cdecl setTimeToPtr(int a1)
