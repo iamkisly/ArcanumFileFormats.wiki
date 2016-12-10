@@ -1,3 +1,12 @@
+Procedure for reading maps:
+1. reading properties file
+2. reading start location
+3. loading mobile objects
+4. loading mobile dynamic objects
+5. load postprocess
+6. load terrain
+7. load jump points
+
 
 ```CPP
 signed int __cdecl sub_46B9A0(char *a1, char *a2, int a3) //int map_open( char* folder, char* ?, IntPrt? destination)
