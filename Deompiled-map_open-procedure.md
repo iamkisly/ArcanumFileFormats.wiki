@@ -1,12 +1,13 @@
-Procedure for reading maps:
+###Procedure for reading maps:
 1. reading properties file
-2. reading start location
-3. loading mobile objects
-4. loading mobile dynamic objects
-5. load postprocess
-6. load terrain
-7. load jump points
+1. reading start location
+1. loading mobile objects
+1. loading mobile dynamic objects
+1. load postprocess
+1. load terrain
+1. load jump points
 
+Export from AdaPro6.8 & HexRays (already changed names of procedures) 
 
 ```CPP
 signed int __cdecl sub_46B9A0(char *a1, char *a2, int a3) //int map_open( char* folder, char* ?, IntPrt? destination)
