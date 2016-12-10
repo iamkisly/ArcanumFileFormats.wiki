@@ -1,4 +1,4 @@
-###Procedure for reading maps:
+###Procedure for reading maps
 1. reading properties file
 1. reading start location
 1. loading mobile objects
