@@ -229,7 +229,7 @@ unsigned int __cdecl sub_46F2E0(unsigned int a1)
   int v19; // [sp+Ch] [bp-8h]@5
   int v20; // [sp+10h] [bp-4h]@5
 
-  switch ( sub_516C10(a1) )
+  switch ( sub_516C10(a1) ) // a1 >> 28
   {
     case 0u:
       a1 = sub_5172C0(a1, 0);
