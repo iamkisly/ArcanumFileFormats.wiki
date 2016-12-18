@@ -40,10 +40,10 @@ int __cdecl sub_46F8B0(int a1, char *a2)
     return 13;
   v3 = sub_46F2E0(a1);
   v4 = v3;
-  v5 = sub_516C10(v3);
+  v5 = sub_516C10(v3); // a1 >> 28
   if ( !v5 )
   {
-    if ( !sub_454AB0(v4, a2) )
+    if ( !sub_454AB0(v4, a2) ) //GET_TILE_PATH
       return 16;
     return 0;
   }
