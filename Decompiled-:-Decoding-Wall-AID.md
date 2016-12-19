@@ -107,3 +107,48 @@ int __cdecl sub_4579A0(int a1, char *a2)
 }
 // 5AA080: using guessed type int dword_5AA080;
 ```
+
+```CPP
+//----- (00517FE0) --------------------------------------------------------
+int __cdecl sub_517FE0(unsigned int a1)
+{
+  int result; // eax@2
+
+  if ( sub_516C10(a1) == 1 )
+    result = (a1 >> 20) & 0xFF;
+  else
+    result = 0;
+  return result;
+}
+```
+
+```CPP
+//----- (00516D90) --------------------------------------------------------
+int __cdecl sub_516D90(unsigned int a1)
+{
+  unsigned int v1; // eax@1
+  int result; // eax@8
+
+  v1 = sub_516C10(a1);
+  if ( v1 && v1 != 5 && v1 != 8 && v1 != 10 && v1 != 6 && v1 != 11 )
+  {
+    if ( v1 == 9 )
+    {
+      result = (a1 >> 9) & 7;
+    }
+    else if ( v1 == 14 )
+    {
+      result = (a1 >> 9) & 7;
+    }
+    else
+    {
+      result = (a1 >> 11) & 7;
+    }
+  }
+  else
+  {
+    result = 0;
+  }
+  return result;
+}
+```
