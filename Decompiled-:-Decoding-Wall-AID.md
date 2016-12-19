@@ -152,3 +152,59 @@ int __cdecl sub_516D90(unsigned int a1)
   return result;
 }
 ```
+sub_517F70
+```CPP
+//----- (00517F70) --------------------------------------------------------
+int __cdecl sub_517F70(unsigned int a1)
+{
+  int result; // eax@2
+
+  if ( sub_516C10(a1) == 1 )
+    result = (a1 >> 14) & 0x3F;
+  else
+    result = 0;
+  return result;
+}
+```
+
+```CPP
+//----- (00518080) --------------------------------------------------------
+int __cdecl sub_518080(unsigned int a1)
+{
+  unsigned int v1; // eax@1
+  int result; // eax@2
+
+  v1 = sub_516C10(a1);
+  switch ( v1 )
+  {
+    case 1u:
+      result = a1 & 0x480;
+      break;
+    case 3u:
+      result = a1 & 0x200;
+      break;
+    case 6u:
+      result = a1 & 0x800;
+      break;
+    default:
+      result = 0;
+      break;
+  }
+  return result;
+}
+```
+
+```CPP
+//----- (00518010) --------------------------------------------------------
+int __cdecl sub_518010(unsigned int a1)
+{
+  int result; // eax@2
+
+  if ( sub_516C10(a1) == 1 )
+    result = (a1 >> 8) & 3;
+  else
+    result = 0;
+  return result;
+}
+```
+
