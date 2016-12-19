@@ -28,7 +28,82 @@ int __cdecl sub_457AB0(int a1, int a2, int a3, int a4, char *a5)
 // 578E7C: using guessed type void **off_578E7C[5];
 // 578E80: using guessed type void **off_578E80[4];
 ```
+
+Ахтунг!
 ```CPP
 void **off_578E7C[5] = { &off_578FEC, &off_578FE8, &off_578FE4, &off_578FE8, &off_578FE0 }; // weak
 void **off_578E80[4] = { &off_578FE8, &off_578FE4, &off_578FE8, &off_578FE0 }; // weak
+```
+Взызываем sub_457AB0
+```CPP
+//----- (004579A0) --------------------------------------------------------
+int __cdecl sub_4579A0(int a1, char *a2)
+{
+  int v2; // esi@1
+  int result; // eax@2
+  int v4; // edi@3
+  int v5; // ebp@3
+  __int16 v6; // bx@3
+  int v7; // esi@3
+  signed __int16 v8; // ax@7
+  int v9; // ebx@13
+  int v10; // ecx@23
+  int v11; // [sp+14h] [bp+4h]@3
+
+  v2 = a1;
+  if ( sub_516C10(a1) == 1 )
+  {
+    v11 = sub_517FE0(a1);
+    v4 = sub_516D90(v2);
+    v5 = sub_517F70(v2);
+    v6 = sub_518080(v2);
+    v7 = sub_518010(v2);
+    if ( v4 == 2 || v4 == 3 || v4 == 6 || v4 == 7 )
+    {
+      v8 = 0;
+      if ( HIBYTE(v6) & 4 )
+        v8 = 128;
+      if ( v6 & 0x80 )
+        HIBYTE(v8) |= 4u;
+      v6 = v8;
+    }
+    if ( HIBYTE(v6) & 4 )
+    {
+      v9 = 1024;
+      if ( v5 == 7 )
+        v5 = 0;
+    }
+    else if ( v6 & 0x80 )
+    {
+      v9 = 128;
+      if ( v5 == 8 )
+        v5 = 0;
+    }
+    else
+    {
+      v9 = 0;
+    }
+    if ( v11 < dword_5AA07C )
+    {
+      if ( v4 / 2 && v4 / 2 != 3 )
+        v10 = *((_DWORD *)dword_5AA084 + 8 * v11 + 3);
+      else
+        v10 = *((_DWORD *)dword_5AA084 + 8 * v11 + 1);
+      if ( v10 < dword_5AA080 )
+        result = sub_457AB0(*((_DWORD *)dword_5AA094 + v10), v5, v9, v7, a2);
+      else
+        result = 0;
+    }
+    else
+    {
+      result = 0;
+    }
+  }
+  else
+  {
+    result = 0;
+  }
+  return result;
+}
+// 5AA080: using guessed type int dword_5AA080;
 ```
