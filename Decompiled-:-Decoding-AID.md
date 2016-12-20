@@ -55,7 +55,7 @@ int __cdecl sub_46F8B0(int a1, char *a2)
   }
   if ( v5 == 3 )
   {
-    if ( !sub_49FC50(v4, a2) ) //
+    if ( !sub_49FC50(v4, a2) ) // PORTAL
       return 16;
     return 0;
   }
@@ -65,7 +65,7 @@ int __cdecl sub_46F8B0(int a1, char *a2)
     v31 += sub_516C20(v4);
     if ( sub_452240(dword_5AA2B4, &v31) )
     {
-      sprintf(a2, aArtSceneryS, v32);
+      sprintf(a2, aArtSceneryS, v32); // "art\\scenery\\%s"
       return 0;
     }
     return 16;
@@ -76,7 +76,7 @@ int __cdecl sub_46F8B0(int a1, char *a2)
     v31 += sub_516C20(v4);
     if ( sub_452240(dword_5AA29C, &v31) )
     {
-      sprintf(a2, aArtContainerS, v32);
+      sprintf(a2, aArtContainerS, v32); // "art\\container\\%s"
       return 0;
     }
     return 16;
