@@ -7,7 +7,7 @@ Map files
     - [X] Tile
     - [X] Obj
     - [ ] Roof
-    - [ ] Script
+    - [X] Script
     - [ ] ...
 - [X] Parse PRP
 - [X] Parse JMP
@@ -22,7 +22,7 @@ Other Files
     - [X] MOB 
     - [X] PRO 
     - [X] SEC 
-    - [ ] Flags (Not Complete)
+    - [X] Flags
 - [X] Parse FACWALK 
 - [X] Parse MES
     - [X] Parse 
