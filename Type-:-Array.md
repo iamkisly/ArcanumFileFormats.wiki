@@ -44,3 +44,16 @@ Example of obj_f_scripts_idx (ScriptArray) using the structures inside.
 13 00 00 00 | IDENTITY FLAG0
 00 00 00 00 | IDENTITY FLAG1 OR RESERVED
 ```
+
+Частный случай. Существует только в mob файлах
+
+```hex
+01 | IS_NULL FIELD
+04 00 00 00 | ELEMENT_SIZE (BYTES) 
+00 00 00 00 | ELEMENT_COUNT
+04 00 00 00 | UNKNOWN FIELD (the serial number of the array?)
+
+02 00 00 00 | COUNT
+0D 00 00 00 | IDENTITY FLAG0
+00 00 00 00 | IDENTITY FLAG1 OR RESERVED
+```
